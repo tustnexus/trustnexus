@@ -5,7 +5,7 @@ Harvard alumnus. Lives in Mumbai. Resided at IIT Bombay 2002–2020.
 ---
 
 ## What I contribute occasionally now
-I have been a [scholar](https://anilbahuman.com/scholar). Now I contribute [Ramayana retellings](https://hyphenplay.com) and [Mumbai romance](https://hyphenplay.com/parelpapers). Genres I write in are Historical Fiction and Contemporary Romance.
+I have been a [scholar](https://anilbahuman.com/scholar). Now I contribute [Ramayana retellings](https://hyphenplay.com) and [Mumbai romance](https://hyphenplay.com/parel1). Genres I write in are Historical Fiction and Contemporary Romance.
 
 ---
 
